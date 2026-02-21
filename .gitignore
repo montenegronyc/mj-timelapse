@@ -1,0 +1,9 @@
+*.jpeg
+*.jpg
+*.png
+*.webp
+*.mp4
+manifest.json
+downloads/
+.timelapse_work/
+.DS_Store
